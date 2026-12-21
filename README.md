@@ -95,6 +95,7 @@ Workflows powered by OpenAI GPT-4, Google Gemini, and LangChain agents. Build ch
 | 28 | [Blockchain DEX Screener Insights Agent](workflows/0340_Telegram_Automation_Webhook.json) | telegram, agent, memorybufferwindow, lmchatopenai, toolhttprequest, chattrigger | 15 |
 | 29 | [0363 HTTP Executeworkflow Automate Webhook](workflows/0363_HTTP_Executeworkflow_Automate_Webhook.json) | agent, lmchatopenai, chattrigger, toolworkflow | 20 |
 | 30 | [0371 Executeworkflow Summarize Send Triggered](workflows/0371_Executeworkflow_Summarize_Send_Triggered.json) | memorybufferwindow, openai, chattrigger, toolcode, toolworkflow | 15 |
+| 31 | [Recover an existing GPT Image generation by trace ID](workflows/AI_GPTImage_AceDataCloud_RecoverTaskByTraceId.json) | GPT Image, Manual Trigger, Set | 3 |
 
 > **+754 more workflows in this category** — browse the `workflows/` folder
 
