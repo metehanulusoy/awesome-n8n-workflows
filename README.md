@@ -61,6 +61,8 @@ This repository contains **battle-tested n8n workflow templates** that you can i
 
 ## 🤖 AI & LLM Agents
 
+[Check provider usage on a local Ollama HTTP call](workflows/AI_HTTP_NeoMundi_Check_Local_Model_Usage.json) with `n8n-nodes-neomundi` and submission disabled. See the [source and run notes](https://github.com/neomundi-io/neomundi-integrations/blob/2e8925903fe201c1363ab2c54d7d3ebaa397f499/integrations/n8n/README.md#4-what-you-get-back) and the [MIT notice](workflows/NeoMundi-MIT-NOTICE.txt).
+
 Workflows powered by OpenAI GPT-4, Google Gemini, and LangChain agents. Build chatbots, document analyzers, content generators, and autonomous AI pipelines.
 
 | # | Workflow | Services | Nodes |
